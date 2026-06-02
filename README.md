@@ -1,4 +1,6 @@
-# Password Security Analyzer  link : https://password-security-analyzer-hgh3.onrender.com
+# Password Security Analyzer  
+
+link : https://password-security-analyzer-hgh3.onrender.com
 
 A Flask-based web application that analyzes password strength using security parameters such as length, uppercase and lowercase letters, numbers, and special characters. The project provides real-time feedback and suggestions to help users create strong and secure passwords.
 
